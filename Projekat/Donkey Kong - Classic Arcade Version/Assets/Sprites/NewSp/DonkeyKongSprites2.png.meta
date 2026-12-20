@@ -1,0 +1,2298 @@
+fileFormatVersion: 2
+guid: 44a21e1a0d0bd1f4e8d1810c0fa518ce
+timeCreated: 1497164803
+licenseType: Free
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: DonkeyKongSprites2_0
+    21300002: DonkeyKongSprites2_1
+    21300004: DonkeyKongSprites2_2
+    21300006: DonkeyKongSprites2_3
+    21300008: DonkeyKongSprites2_4
+    21300010: DonkeyKongSprites2_5
+    21300012: DonkeyKongSprites2_6
+    21300014: DonkeyKongSprites2_7
+    21300016: DonkeyKongSprites2_8
+    21300018: DonkeyKongSprites2_9
+    21300020: DonkeyKongSprites2_10
+    21300022: DonkeyKongSprites2_11
+    21300024: DonkeyKongSprites2_12
+    21300026: DonkeyKongSprites2_13
+    21300028: DonkeyKongSprites2_14
+    21300030: DonkeyKongSprites2_15
+    21300032: DonkeyKongSprites2_16
+    21300034: DonkeyKongSprites2_17
+    21300036: DonkeyKongSprites2_18
+    21300038: DonkeyKongSprites2_19
+    21300040: DonkeyKongSprites2_20
+    21300042: DonkeyKongSprites2_21
+    21300044: DonkeyKongSprites2_22
+    21300046: DonkeyKongSprites2_23
+    21300048: DonkeyKongSprites2_24
+    21300050: DonkeyKongSprites2_25
+    21300052: DonkeyKongSprites2_26
+    21300054: DonkeyKongSprites2_27
+    21300056: DonkeyKongSprites2_28
+    21300058: DonkeyKongSprites2_29
+    21300060: DonkeyKongSprites2_30
+    21300062: DonkeyKongSprites2_31
+    21300064: DonkeyKongSprites2_32
+    21300066: DonkeyKongSprites2_33
+    21300068: DonkeyKongSprites2_34
+    21300070: DonkeyKongSprites2_35
+    21300072: DonkeyKongSprites2_36
+    21300074: DonkeyKongSprites2_37
+    21300076: DonkeyKongSprites2_38
+    21300078: DonkeyKongSprites2_39
+    21300080: DonkeyKongSprites2_40
+    21300082: DonkeyKongSprites2_41
+    21300084: DonkeyKongSprites2_42
+    21300086: DonkeyKongSprites2_43
+    21300088: DonkeyKongSprites2_44
+    21300090: DonkeyKongSprites2_45
+    21300092: DonkeyKongSprites2_46
+    21300094: DonkeyKongSprites2_47
+    21300096: DonkeyKongSprites2_48
+    21300098: DonkeyKongSprites2_49
+    21300100: DonkeyKongSprites2_50
+    21300102: DonkeyKongSprites2_51
+    21300104: DonkeyKongSprites2_52
+    21300106: DonkeyKongSprites2_53
+    21300108: DonkeyKongSprites2_54
+    21300110: DonkeyKongSprites2_55
+    21300112: DonkeyKongSprites2_56
+    21300114: DonkeyKongSprites2_57
+    21300116: DonkeyKongSprites2_58
+    21300118: DonkeyKongSprites2_59
+    21300120: DonkeyKongSprites2_60
+    21300122: DonkeyKongSprites2_61
+    21300124: DonkeyKongSprites2_62
+    21300126: DonkeyKongSprites2_63
+    21300128: DonkeyKongSprites2_64
+    21300130: DonkeyKongSprites2_65
+    21300132: DonkeyKongSprites2_66
+    21300134: DonkeyKongSprites2_67
+    21300136: DonkeyKongSprites2_68
+    21300138: DonkeyKongSprites2_69
+    21300140: DonkeyKongSprites2_70
+    21300142: DonkeyKongSprites2_71
+    21300144: DonkeyKongSprites2_72
+    21300146: DonkeyKongSprites2_73
+    21300148: DonkeyKongSprites2_74
+    21300150: DonkeyKongSprites2_75
+    21300152: DonkeyKongSprites2_76
+    21300154: DonkeyKongSprites2_77
+    21300156: DonkeyKongSprites2_78
+    21300158: DonkeyKongSprites2_79
+    21300160: DonkeyKongSprites2_80
+    21300162: DonkeyKongSprites2_81
+    21300164: DonkeyKongSprites2_82
+    21300166: DonkeyKongSprites2_83
+    21300168: DonkeyKongSprites2_84
+    21300170: DonkeyKongSprites2_85
+    21300172: DonkeyKongSprites2_86
+    21300174: DonkeyKongSprites2_87
+    21300176: DonkeyKongSprites2_88
+    21300178: DonkeyKongSprites2_89
+    21300180: DonkeyKongSprites2_90
+    21300182: DonkeyKongSprites2_91
+    21300184: DonkeyKongSprites2_92
+    21300186: DonkeyKongSprites2_93
+    21300188: DonkeyKongSprites2_94
+    21300190: DonkeyKongSprites2_95
+    21300192: DonkeyKongSprites2_96
+    21300194: DonkeyKongSprites2_97
+    21300196: DonkeyKongSprites2_98
+    21300198: DonkeyKongSprites2_99
+    21300200: DonkeyKongSprites2_100
+    21300202: DonkeyKongSprites2_101
+    21300204: DonkeyKongSprites2_102
+    21300206: DonkeyKongSprites2_103
+    21300208: DonkeyKongSprites2_104
+    21300210: DonkeyKongSprites2_105
+    21300212: DonkeyKongSprites2_106
+    21300214: DonkeyKongSprites2_107
+    21300216: DonkeyKongSprites2_108
+    21300218: DonkeyKongSprites2_109
+    21300220: DonkeyKongSprites2_110
+    21300222: DonkeyKongSprites2_111
+    21300224: DonkeyKongSprites2_112
+    21300226: DonkeyKongSprites2_113
+    21300228: DonkeyKongSprites2_114
+    21300230: DonkeyKongSprites2_115
+    21300232: DonkeyKongSprites2_116
+    21300234: DonkeyKongSprites2_117
+    21300236: DonkeyKongSprites2_118
+    21300238: DonkeyKongSprites2_119
+    21300240: DonkeyKongSprites2_120
+    21300242: DonkeyKongSprites2_121
+    21300244: DonkeyKongSprites2_122
+    21300246: DonkeyKongSprites2_123
+    21300248: DonkeyKongSprites2_124
+    21300250: DonkeyKongSprites2_125
+    21300252: DonkeyKongSprites2_126
+    21300254: DonkeyKongSprites2_127
+    21300256: DonkeyKongSprites2_128
+    21300258: DonkeyKongSprites2_129
+    21300260: DonkeyKongSprites2_130
+    21300262: DonkeyKongSprites2_131
+    21300264: DonkeyKongSprites2_132
+    21300266: DonkeyKongSprites2_133
+    21300268: DonkeyKongSprites2_134
+    21300270: DonkeyKongSprites2_135
+    21300272: DonkeyKongSprites2_136
+    21300274: DonkeyKongSprites2_137
+    21300276: DonkeyKongSprites2_138
+    21300278: DonkeyKongSprites2_139
+    21300280: DonkeyKongSprites2_140
+    21300282: DonkeyKongSprites2_141
+    21300284: DonkeyKongSprites2_142
+    21300286: DonkeyKongSprites2_143
+    21300288: DonkeyKongSprites2_144
+    21300290: DonkeyKongSprites2_145
+    21300292: DonkeyKongSprites2_146
+    21300294: DonkeyKongSprites2_147
+    21300296: DonkeyKongSprites2_148
+    21300298: DonkeyKongSprites2_149
+    21300300: DonkeyKongSprites2_150
+    21300302: DonkeyKongSprites2_151
+    21300304: DonkeyKongSprites2_152
+    21300306: DonkeyKongSprites2_153
+    21300308: DonkeyKongSprites2_154
+    21300310: DonkeyKongSprites2_155
+    21300312: DonkeyKongSprites2_156
+  serializedVersion: 4
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: -1
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+  - buildTarget: Standalone
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+  - buildTarget: tvOS
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+  - buildTarget: Android
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+  - buildTarget: WebGL
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_0
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 440
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_1
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 440
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_2
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 440
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_3
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 440
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_4
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 440
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_5
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 441
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_6
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 440
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_7
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 440
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 440
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_9
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 440
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_10
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 440
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_11
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 440
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_12
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 440
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_13
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 440
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_14
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 440
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_15
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 441
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_16
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 440
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_17
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 440
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_18
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 440
+        width: 12
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_19
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 440
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_20
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 440
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_21
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 440
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_22
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 440
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_23
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 440
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_24
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 440
+        width: 12
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_25
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 440
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_26
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 440
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_27
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 440
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_28
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 440
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_29
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 440
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_30
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 392
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_31
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 392
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_32
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 392
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_33
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 392
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_34
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 392
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_35
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 392
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_36
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 392
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_37
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 392
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_38
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 392
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_39
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 392
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_40
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 392
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_41
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 392
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_42
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 392
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_43
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 392
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_44
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 377
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_45
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 377
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_46
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 377
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_47
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 377
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_48
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 377
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_49
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 377
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_50
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 377
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_51
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 377
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_52
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 377
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_53
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 377
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_54
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 355
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_55
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 355
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_56
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 355
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_57
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 364
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_58
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 365
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_59
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 366
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_60
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 367
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_61
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 364
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_62
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 365
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_63
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 366
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_64
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 367
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_65
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 361
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_66
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 361
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_67
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 362
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_68
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 361
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_69
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 365
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_70
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 365
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_71
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 365
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_72
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 365
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_73
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 365
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_74
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 365
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_75
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 365
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_76
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 365
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_77
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 365
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_78
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 365
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_79
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 365
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_80
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 365
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_81
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 365
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_82
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 365
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_83
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 364
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_84
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 365
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_85
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 365
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_86
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 365
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_87
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 365
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_88
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 365
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_89
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 365
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_90
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 365
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_91
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 365
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_92
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 365
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_93
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 365
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_94
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 362
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_95
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 364
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_96
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 365
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_97
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 367
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_98
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 370
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_99
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 352
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_100
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 352
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_101
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 360
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_102
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 361
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_103
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 361
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_104
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 361
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_105
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 361
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_106
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 353
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_107
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 353
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_108
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 353
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_109
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 353
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_110
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 353
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_111
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 353
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_112
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 353
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_113
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 353
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_114
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 353
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_115
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 353
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_116
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 312
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_117
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 312
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_118
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 312
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_119
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 312
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_120
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 312
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_121
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 312
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_122
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 312
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_123
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 312
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_124
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 312
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_125
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 312
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_126
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 315
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_127
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 315
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_128
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 315
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_129
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 315
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_130
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 315
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_131
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 315
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_132
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 312
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_133
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 312
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_134
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 312
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_135
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 312
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_136
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 312
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_137
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 312
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_138
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 312
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_139
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 312
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_140
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 312
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_141
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 315
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_142
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 315
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_143
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 315
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_144
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 315
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_145
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 315
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_146
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 315
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_147
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 316
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_148
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 312
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_149
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 312
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_150
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 315
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_151
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 315
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_152
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 315
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_153
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 48
+        width: 224
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_154
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 48
+        width: 224
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_155
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 48
+        width: 224
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: DonkeyKongSprites2_156
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 48
+        width: 224
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      tessellationDetail: 0
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
